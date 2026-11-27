@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a third-year BTEC student. I'm currently working on my skills in DSA and web development, and I'm currently learning JavaScript and DSA.
+I am a third-year BTEC student. I'm currently working on my skills in DSA and web development, and I'm currently learning DSA.
 
 
 # 💻 Tech Stack:
